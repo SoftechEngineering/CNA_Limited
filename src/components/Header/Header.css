@@ -1,0 +1,26 @@
+/* Header specific styles */
+
+/* Hide #full_bg overlay - user doesn't want the dull overlay effect */
+#full_bg.over {
+  display: none !important;
+}
+
+/* Ensure nav-content-warp is interactive when active */
+.nav-content-warp.over {
+  pointer-events: auto;
+}
+
+.nav-content-warp:not(.over) {
+  pointer-events: none;
+}
+
+/* Ensure nav-cont items are clickable when visible */
+.nav-cont.on {
+  pointer-events: auto;
+  position: relative;
+  z-index: 999;
+}
+
+.nav-cont:not(.on) {
+  pointer-events: none;
+}

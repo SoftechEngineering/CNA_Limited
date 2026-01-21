@@ -1,0 +1,31 @@
+/* App-specific styles */
+.wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100%;
+}
+
+#fullpage {
+  position: relative;
+}
+
+.section {
+  position: relative;
+  width: 100%;
+}
+
+.index-banner-warp {
+  position: relative;
+  width: 100%;
+}
+
+.banner-bg {
+  position: relative;
+  width: 100%;
+}
+
+.banner-bg img {
+  width: 100%;
+  height: auto;
+  display: block;
+}

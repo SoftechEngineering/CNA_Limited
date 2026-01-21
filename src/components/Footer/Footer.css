@@ -1,0 +1,14 @@
+/* Footer styles - ensure footer is visible */
+.footer {
+  width: 100%;
+  border-top: 1px solid #DB2B3B;
+  background-color: #e8e8ea;
+  position: relative;
+  z-index: 1;
+}
+
+/* Ensure footer is visible in section5 */
+.section5 .footer {
+  display: block;
+  visibility: visible;
+}
